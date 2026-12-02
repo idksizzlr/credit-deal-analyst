@@ -1,0 +1,18 @@
+{
+  "company_name": "Quillmere Freight",
+  "stage": "Analysis",
+  "deal_type": "Debt",
+  "sector": "Logistics and distribution",
+  "amount_usd": 2500000,
+  "irr_target_pct": 13.5,
+  "rate_meaning": "debt_interest",
+  "seniority": "Senior secured",
+  "payment_frequency": "quarterly",
+  "term_months": 36,
+  "collateral": "First lien on 42 refrigerated trailers and 18 tractors",
+  "key_terms": "2% origination fee; quarterly interest; principal amortises in equal quarterly instalments",
+  "description": "Regional refrigerated trucking company seeking a term loan to refinance equipment debt and add 10 trailers.",
+  "origin": "Broker introduction",
+  "activity_log": "First call with the CFO. Management walked through the fleet and the top three customers. They asked whether we can close within six weeks.",
+  "documents_folder": "examples/documents/quillmere-freight"
+}

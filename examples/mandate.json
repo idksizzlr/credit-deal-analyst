@@ -1,0 +1,23 @@
+{
+  "company_name": "Example Credit Company",
+  "about": "a USD-denominated private credit company that lends to operating businesses in the United States",
+  "return_floor_pct": 10.0,
+  "approve_hurdle_pct": 13.0,
+  "senior_secured_hurdle_pct": 11.0,
+  "mezzanine_blended_hurdle_pct": 16.0,
+  "term_months_min": 6,
+  "term_months_max": 48,
+  "preferred_sectors": [
+    "Logistics and distribution",
+    "Healthcare services",
+    "Specialty manufacturing",
+    "Business services"
+  ],
+  "avoid": [
+    "Pre-revenue startups",
+    "High-cost consumer lending",
+    "Crypto and speculative assets"
+  ],
+  "concentration_rule": "A deal that would become the book's largest position, or make its sector the largest, is addressed as a concentration risk or a sizing condition.",
+  "not_a_fund": true
+}

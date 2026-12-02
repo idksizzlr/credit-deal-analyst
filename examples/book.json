@@ -1,0 +1,62 @@
+{
+  "positions": [
+    {
+      "company": "Vantrell Clinics",
+      "sector": "Healthcare services",
+      "deal_type": "Debt",
+      "debt_interest_pct": 14.0,
+      "blended_irr_pct": null,
+      "upside_kind": null,
+      "outstanding_usd": 3000000,
+      "payment_status": "Paying on time"
+    },
+    {
+      "company": "Corvane Fabrication",
+      "sector": "Specialty manufacturing",
+      "deal_type": "Hybrid",
+      "debt_interest_pct": 12.5,
+      "blended_irr_pct": 18.2,
+      "upside_kind": "equity",
+      "outstanding_usd": 2200000,
+      "payment_status": "Paying on time"
+    },
+    {
+      "company": "Ellisford Software",
+      "sector": "Business services",
+      "deal_type": "Debt",
+      "debt_interest_pct": 15.0,
+      "blended_irr_pct": null,
+      "upside_kind": null,
+      "outstanding_usd": 1500000,
+      "payment_status": "Paying on time"
+    },
+    {
+      "company": "Pellham Cold Storage",
+      "sector": "Logistics and distribution",
+      "deal_type": "Debt",
+      "debt_interest_pct": 13.0,
+      "blended_irr_pct": null,
+      "upside_kind": null,
+      "outstanding_usd": 1800000,
+      "payment_status": "Late, in its cure period"
+    }
+  ],
+  "passed": [
+    {
+      "company": "Draymont Consumer Finance",
+      "sector": "Consumer lending",
+      "deal_type": "Debt",
+      "amount_usd": 4000000,
+      "irr_target_pct": 19.0
+    }
+  ],
+  "pipeline": [
+    {
+      "company": "Kestrel Yard Services",
+      "sector": "Logistics and distribution",
+      "deal_type": "Debt",
+      "amount_usd": 1200000,
+      "irr_target_pct": 14.0
+    }
+  ]
+}
